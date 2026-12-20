@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**muneebtareen/muneebtareen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Username: muneebtareen
+Profile bio:
+  > Cybersecurity student @ PAF-IAST | Building Trust Badge (verifiable
+  > device-trust reports) | Learning Linux & how LLMs work
+Location: Muzaffarabad, Pakistan. Link: your LinkedIn URL.
+Profile README (repo named exactly your username):
+  > Hi, I'm Muneeb — cybersecurity student at Pak-Austria Fachhochschule
+  > (PAF-IAST), Muzaffarabad.
+  >
+  > Currently: building Trust Badge, a diagnostics app that produces
+  > cryptographically signed health reports for second-hand phones;
+  > learning Linux (Pearson Linux Fundamentals, via HEC Coursera) and
+  > how transformer models work by building a small GPT from scratch.
