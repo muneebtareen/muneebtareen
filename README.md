@@ -1,16 +1,30 @@
-## Hi there 👋
+Hi, I'm Muneeb 👋
+Cybersecurity student @ Pak-Austria Fachhochschule (PAF-IAST) · Muzaffarabad, Pakistan
+I build things at the intersection of security and AI — and I learn by
+building, not just by collecting certificates.
+🔨 Currently building
+Trust Badge (in development)
+A diagnostics app for second-hand phones that runs on-device hardware and
+integrity checks — battery, display, cameras, sensors, root/tamper evidence,
+malware traces — and issues a cryptographically signed, QR-verifiable health
+report a buyer can actually trust. Built with a computer-engineering
+collaborator; my side is the trust layer: tamper detection, signed reports,
+and malware-trace scanning.
+📚 Currently learning
+Linux — Pearson Linux Fundamentals Specialization (via HEC Coursera),
+  aiming for real terminal fluency, not just the badge
+How LLMs work — building a small GPT from scratch in PyTorch:
+  embeddings, multi-head causal self-attention, transformer blocks,
+  next-token training
+Cybersecurity foundations — Cisco Introduction to Cybersecurity,
+  networking and security fundamentals
+🧭 Interests
+Android security · Cryptography & verifiable reports · Linux ·
+Transformer models · AI training & evaluation
+📫 Connect
+LinkedIn: linkedin.com/in/muneebtareen
+Instagram: @muneebtareen_
+GitHub: @muneebtareen
 
-Username: muneebtareen
-
-Profile bio:
-  > Cybersecurity student @ PAF-IAST | Building Trust Badge (verifiable
-  > device-trust reports) | Learning Linux & how LLMs work
-Location: Muzaffarabad, Pakistan. Link: [LinkedIn URL](https://www.linkedin.com/in/muneebtareen).
-> 
-  > Hi, I'm Muneeb — cybersecurity student at Pak-Austria Fachhochschule
-  > (PAF-IAST), Muzaffarabad.
-  >
-  > Currently: building Trust Badge, a diagnostics app that produces
-  > cryptographically signed health reports for second-hand phones;
-  > learning Linux (Pearson Linux Fundamentals, via HEC Coursera) and
-  > how transformer models work by building a small GPT from scratch.
+*Proof of work over promises — everything here is either shipped, in
+development, or honestly labelled as learning.*
