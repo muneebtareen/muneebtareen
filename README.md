@@ -4,8 +4,8 @@ Username: muneebtareen
 Profile bio:
   > Cybersecurity student @ PAF-IAST | Building Trust Badge (verifiable
   > device-trust reports) | Learning Linux & how LLMs work
-Location: Muzaffarabad, Pakistan. Link: your LinkedIn URL.
-Profile README (repo named exactly your username):
+Location: Muzaffarabad, Pakistan. Link: [LinkedIn URL](https://www.linkedin.com/in/muneebtareen).
+> 
   > Hi, I'm Muneeb — cybersecurity student at Pak-Austria Fachhochschule
   > (PAF-IAST), Muzaffarabad.
   >
